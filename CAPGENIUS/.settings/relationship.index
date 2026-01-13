@@ -1,1 +1,20 @@
-[ ]
+[ {
+  "baseItem" : {
+    "id" : "_d1EjkPDSEfCy961UC758jw",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_lYbx4PDTEfCy961UC758jw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_ldPlwPCZEfCGvNoeIucjZQ",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_ldPlwPCZEfCGvNoeIucjZQ - metadata",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+} ]
