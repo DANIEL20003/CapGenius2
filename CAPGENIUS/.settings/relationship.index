@@ -133,6 +133,25 @@
   } ]
 }, {
   "baseItem" : {
+    "id" : "_YqE8wPF_EfCI_rl7ykSx3w",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_IJvdMPCeEfCuzssCpnipdA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_lYbx4PDTEfCy961UC758jw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_IJvdMPCeEfCuzssCpnipdA - SUB_GRUPO_PRODUCTO",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
     "id" : "_b463IPFaEfC9HsONWXARgw",
     "version" : "0.1",
     "type" : "job"
